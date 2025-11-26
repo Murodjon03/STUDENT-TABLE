@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Table</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 20px;
+      background: #f4f4f4;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      animation: fadeIn 2s ease-in;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      animation: slideUp 1s ease-out;
+    }
+
+    th, td {
+      border: 2px solid #4CAF50;
+      padding: 10px;
+      text-align: left;
+      transition: background 0.3s;
+    }
+
+    th {
+      background-color: #4CAF50;
+      color: white;
+      position: relative;
+    }
+
+    td:hover {
+      background-color: #6cd651;
+    }
+
+    th[title]:hover::after {
+      content: attr(title);
+      position: absolute;
+      bottom: -25px;
+      left: 0;
+      background: #333;
+      color: #fff;
+      padding: 5px;
+      font-size: 12px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    @media screen and (max-width: 600px) {
+      th:nth-child(n+3), td:nth-child(n+3) {
+        display: none;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Student Progress Table</h2>
+
+  
+  
+
+  <table>
+    <tr>
+      <th title="Row number">Number</th>
+      <th title="Student's full name">Full Name</th>
+      <th title="Course enrolled">Course</th>
+      <th title="Unique student ID">Student ID</th>
+      <th title="Year of study">Year</th>
+    </tr> 
+
+
+  <tr>
+    <td>1</td>
+    <td>Aliya Karimova</td>
+    <td>Web Development</td>
+    <td>WD1023</td>
+    <td>2023</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Jānis Ozols</td>
+    <td>UI/UX Design</td>
+    <td>UX2045</td>
+    <td>2024</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Murodjon Rahimov</td>
+    <td>Frontend Engineering</td>
+    <td>FE3098</td>
+    <td>2025</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Elīna Bērziņa</td>
+    <td>Backend Systems</td>
+    <td>BS1122</td>
+    <td>2023</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Tom Smith</td>
+    <td>Full Stack</td>
+    <td>FS7788</td>
+    <td>2024</td>
+  </tr>
+    
+  </table>
+
+</body>
+</html>
